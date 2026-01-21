@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanmathi</title>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Smooth scrolling for nav links */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px; /* adjust if navbar is fixed */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-container">
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#home">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="#about">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="#skills">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#projects">Projects</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="#contact">Contact Me</a></div>
+            </div>
+            <div class="social-links" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                    <a href="https://github.com/code-with-shanmathi"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.youtube.com/@your_channel_name" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.linkedin.com/in/shanmathi-a-453958347/"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/shannu_moonu/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home">
+        <div class="main-container">
+            <div class="image" data-aos="zoom-in-right" data-aos-duration="2000">
+                <img src="my pic 3.png" alt="">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    Hey I'm <span>Shanmathi</span>
+                </h1>
+                <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    Aspiring AI and Data Science professional with strong Python skills and experience in machine learning and computer vision projects, seeking an entry-level role.
+                </p>
+                
+                <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
+                    <a href="SHANMATHI RESUME NEW.pdf" download target="_blank"><button>Download CV</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="about-section">
+        <h2 data-aos="fade-up">About Me</h2>
+        <p data-aos="fade-up" data-aos-delay="100">
+            I have completed my degree in Artificial Intelligence and Data Science, building a strong foundation in programming, data analysis, and machine learning. I enjoy developing Python applications with clarity and real-world relevance.
+        </p>
+        <p data-aos="fade-up" data-aos-delay="200">
+            During my academic journey, I have worked on projects such as machine learning models and object detection systems, strengthening my problem-solving skills.
+        </p>
+        <p data-aos="fade-up" data-aos-delay="300">
+            Besides tech, I am a YouTube vlogger. Vlogging allows me to express creativity, document personal growth, and improve communication skills.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+        <h2 data-aos="fade-up">Skills</h2>
+        <div class="skill-list">
+            <div class="skill" data-aos="fade-up" data-aos-delay="100">Python</div>
+            <div class="skill" data-aos="fade-up" data-aos-delay="200">SQL</div>
+            <div class="skill" data-aos="fade-up" data-aos-delay="300">HTML, CSS and JavaScript</div>
+            <div class="skill" data-aos="fade-up" data-aos-delay="400">Flask</div>
+            <div class="skill" data-aos="fade-up" data-aos-delay="400">Numpy</div>
+            <div class="skill" data-aos="fade-up" data-aos-delay="400">Pandas</div>
+            <div class="skill" data-aos="fade-up" data-aos-delay="400">Matplotlib</div>
+            <div class="skill" data-aos="fade-up" data-aos-delay="500">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+<section id="projects" class="projects-section">
+    <h2 data-aos="fade-up">Projects</h2>
+
+    <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <h3>YOLOv8 Object Detection</h3>
+            <p>
+                Real-time object detection system trained on a custom dataset using YOLOv8 and deployed with Flask.
+            </p>
+            <div class="project-tech">
+                <span>Python</span>
+                <span>YOLOv8</span>
+                <span>OpenCV</span>
+                <span>Flask</span>
+            </div>
+            <div class="project-links">
+                <a href="https://your-live-project-link.com" target="_blank" class="btn-primary">View Live</a>
+                <a href="https://github.com/code-with-shanmathi/project-repo" target="_blank" class="btn-secondary">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <h3>Big Mart Sales Prediction</h3>
+            <p>
+                Machine learning model to predict product sales using regression techniques and data analysis.
+            </p>
+            <div class="project-tech">
+                <span>Python</span>
+                <span>ML</span>
+                <span>Pandas</span>
+            </div>
+            <div class="project-links">
+                <a href="https://your-live-project-link.com" target="_blank" class="btn-primary">View Live</a>
+                <a href="https://github.com/code-with-shanmathi/project-repo" target="_blank" class="btn-secondary">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+         <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+            <h3>Redux-landing-page</h3>
+            <p>
+                Python-based tool to detect common web vulnerabilities.
+            </p>
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+            <div class="project-links">
+                <a href="https://code-with-shanmathi.github.io/Redux-landing-page/" target="_blank" class="btn-primary">View Live</a>
+                <a href="https://github.com/code-with-shanmathi/Redux-landing-page" target="_blank" class="btn-secondary">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Project 4 -->
+         <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+            <h3>Mobile Cover Store UI</h3>
+            <p>
+                A responsive mobile cover store UI built using HTML, CSS, and JavaScript.
+            </p>
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+                <a href="https://code-with-shanmathi.github.io/Mobile-Case-Mart-using-html-css-javascript/" target="_blank" class="btn-primary">View Live</a>
+                <a href="https://github.com/code-with-shanmathi/Mobile-Case-Mart-using-html-css-javascript" target="_blank" class="btn-secondary">GitHub</a>
+            </div>
+        </div>
+        
+        <!-- Project 5 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="600">
+            <h3>To-Do List Web App</h3>
+            <p>
+                A to-do list web app built using HTML, CSS, and JavaScript.
+            </p>
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+                <a href="https://code-with-shanmathi.github.io/To-Do-List/" target="_blank" class="btn-primary">View Live</a>
+                <a href="https://github.com/code-with-shanmathi/To-Do-List" target="_blank" class="btn-secondary">GitHub</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <h2 data-aos="fade-up">Contact Me</h2>
+        <p data-aos="fade-up" data-aos-delay="100">Email: shanmathi.work123@gmail.com</p>
+        <div class="social-links" data-aos="fade-up" data-aos-delay="200">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </section>
+
+    <!-- AOS SCRIPT -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        offset: 120,       // Start animation 120px before the element enters view
+        duration: 800,     // Animation duration in ms
+        easing: 'ease-in-out',
+        once: true         // Animate only once
+      });
+    </script>
+
+    <!-- NAVBAR DROPDOWN (optional) -->
+    <script>
+        function hamburg(){
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(0px)"
+        }
+        function cancel(){
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(-500px)"
+        }
+    </script>
+
+</body>
+</html>
